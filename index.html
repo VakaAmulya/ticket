@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TicketDesk</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP NAVBAR -->
+<header class="top-navbar">
+  <div class="nav-left">
+    <span class="ticket-icon">
+      <i class="fa-solid fa-ticket"></i>
+    </span>
+    <span class="logo-text">TicketDesk</span>
+  </div>
+
+  <div class="nav-right">
+    <span class="user-icon">SC</span>
+    <span class="username">Sarah Chen</span>
+  </div>
+</header>
+
+<!-- MAIN LAYOUT -->
+<div class="layout">
+
+  <!-- SIDEBAR (25%) -->
+  <aside class="sidebar">
+  <a class="active">
+    <i class="fa-solid fa-ticket"></i>
+    <span>Tickets</span>
+  </a>
+
+  <a href="reports.html">
+    <i class="fa-solid fa-chart-line"></i>
+    <span>Reports</span>
+  </a>
+
+  <a href="about.html">
+    <i class="fa-solid fa-circle-info"></i>
+    <span>About</span>
+  </a>
+</aside>
+
+
+  <!-- CONTENT (75%) -->
+  <main class="content">
+    
+    <header class="topbar">
+      <h1>All Tickets</h1>
+    </header>
+  <div class="border-1">
+    <!-- FILTER BAR -->
+    <div class="filters">
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search by short description...">
+      </div>
+
+      <select>
+        <option>Priority</option>
+        <option>High</option>
+        <option>Medium</option>
+        <option>Low</option>
+      </select>
+
+      <select>
+        <option>State</option>
+        <option>Open</option>
+        <option>In Progress</option>
+        <option>Closed</option>
+      </select>
+
+      <a href="create-ticket.html" class="create-btn">
+        <i class="fa-solid fa-plus"></i>
+        Create Ticket
+      </a>
+    </div>
+  </div>
+    
+    <!-- EMPTY STATE -->
+    <div class="empty-state" id="emptyState">
+
+      <!-- ICON -->
+      <div class="empty-icon">
+        <i class="fa-solid fa-ticket"></i>
+      </div>
+
+      <h2>No tickets yet</h2>
+
+      <p>
+        Get started by creating your first support ticket.<br>
+        Track issues and collaborate with your team.
+      </p>
+
+      <a href="create-ticket.html" class="primary-btn">
+        <i class="fa-solid fa-plus"></i>
+         Create Your First Ticket
+      </a>
+
+    </div>
+
+
+    <!-- TICKET TABLE -->
+    <table class="ticket-table" id="ticketTable">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Description</th>
+          <th>Priority</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="ticketBody"></tbody>
+    </table>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
